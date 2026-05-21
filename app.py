@@ -39,7 +39,7 @@ def load_table(table_name):
     import json
     import struct
 
-    server = "q7cuil2emrae7p7z4omsir3kqi-aoicpbzeh4sehcfzphqcfraapi.datawarehouse.fabric.microsoft.com"
+    server = st.secrets["FABRIC_SERVER"]
     database = "Project_Lakehouse"
 
     result = subprocess.run(
