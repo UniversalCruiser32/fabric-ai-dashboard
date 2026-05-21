@@ -4,3 +4,4 @@ pandas
 plotly
 pyodbc
 semantic-link
+ipywidgets
